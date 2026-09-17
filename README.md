@@ -9,13 +9,13 @@
 
   <br/><br/>
 
-  <h2 style="margin-bottom: 0;">Full Stack Engineer | Web, Mobile & AI Systems</h2>
-  
+  <h2 style="margin-bottom: 0;">Full Stack Engineer | MERN, Next.js & React Native | AI Agents</h2>
+
   <img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20WORK-F59E0B?style=for-the-badge&logo=statuspage&logoColor=0F172A" alt="Status" />
 
   <br/><br/>
 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1100&color=F59E0B&center=true&vCenter=true&width=700&lines=Web%3A+MERN+%26+Multi-Tenant+SaaS;Mobile%3A+React+Native+%E2%86%92+App+Store+%26+Play+Store;AI%3A+LangGraph+Agents+%26+Hybrid+RAG+Pipelines;Backend%3A+Secure+Stripe+Integrations+%26+Microservices" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1100&color=F59E0B&center=true&vCenter=true&width=700&lines=Web%3A+MERN%2C+Next.js+%26+Multi-Tenant+SaaS;Mobile%3A+React+Native+%E2%86%92+App+Store+%26+Play+Store;AI%3A+LangGraph+Agents+%26+Hybrid+RAG+Pipelines;Backend%3A+Secure+Stripe+Integrations+%26+REST+APIs" alt="Typing SVG" />
 
   <br/>
 
@@ -24,7 +24,7 @@
     <a href="https://www.muhammadnauman.engineer"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=F59E0B" alt="Portfolio" /></a>
     <a href="mailto:nauman33183@gmail.com"><img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=F59E0B" alt="Email" /></a>
   </p>
-  
+
   <img src="https://komarev.com/ghpvc/?username=nauman331&label=Profile+Views&color=F59E0B&style=for-the-badge" alt="Profile Views" />
 </div>
 
@@ -32,9 +32,9 @@
 
 ```bash
 $ whoami
-> Full-Stack Engineer building scalable web platforms, mobile apps, and autonomous AI agents.
-> 3+ years shipping production-ready code across MERN, React Native, and LangGraph.
-> Currently architecting scalable SaaS, real-time infra, and seamless Stripe integrations.
+> Full-Stack Engineer building scalable web platforms, mobile apps, and AI agents.
+> 3+ years shipping production-ready code across MERN, Next.js, and React Native.
+> Currently exploring LangGraph, hybrid RAG, and agentic AI workflows.
 ```
 
 <br/>
@@ -49,7 +49,7 @@ $ whoami
         <li>Multi-tenant SaaS dashboards</li>
         <li>Stripe payment flows & webhooks</li>
         <li>Real-time WebSockets (Socket.io)</li>
-        <li>Microservices & Express.js APIs</li>
+        <li>REST APIs with Node.js & Express</li>
       </ul>
     </td>
     <td width="33%" valign="top">
@@ -108,6 +108,7 @@ $ whoami
 <div align="center">
   <b>🌐 Web & Frontend</b><br/><br/>
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
   <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
   <img src="https://img.shields.io/badge/Shadcn_UI-0F172A?style=for-the-badge&logo=shadcnui&logoColor=F59E0B" />
@@ -127,7 +128,8 @@ $ whoami
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
   <img src="https://img.shields.io/badge/Bun-0F172A?style=for-the-badge&logo=bun&logoColor=F59E0B" />
   <img src="https://img.shields.io/badge/Express.js-0F172A?style=for-the-badge&logo=express&logoColor=F59E0B" />
-  <img src="https://img.shields.io/badge/Microservices-0F172A?style=for-the-badge&logo=microservices&logoColor=F59E0B" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Drizzle_ORM-0F172A?style=for-the-badge&logo=drizzle&logoColor=F59E0B" />
   <img src="https://img.shields.io/badge/WebSockets-0F172A?style=for-the-badge&logo=socket.io&logoColor=F59E0B" />
   <img src="https://img.shields.io/badge/Stripe-626CD9?style=for-the-badge&logo=Stripe&logoColor=white" />
   <br/><br/>
@@ -193,7 +195,6 @@ $ whoami
 </div>
 
 <br/>
-
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=F59E0B&height=80&section=footer" width="100%" alt="Footer Banner" />
