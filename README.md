@@ -21,7 +21,7 @@
 
   <p align="center">
     <a href="https://www.linkedin.com/in/muhammad-nauman-72a2b2298/"><img src="https://img.shields.io/badge/LinkedIn-0F172A?style=for-the-badge&logo=linkedin&logoColor=F59E0B" alt="LinkedIn" /></a>
-    <a href="https://www.muhammadnauman.engineer"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=F59E0B" alt="Portfolio" /></a>
+    <a href="https://nauman-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=googlechrome&logoColor=F59E0B" alt="Portfolio" /></a>
     <a href="mailto:nauman33183@gmail.com"><img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=F59E0B" alt="Email" /></a>
   </p>
 
